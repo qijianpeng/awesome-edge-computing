@@ -1074,6 +1074,8 @@ simulator focused on mobile cloud/edge/iot infrastructures.
   implemented in pure C with bindings currently implemented for Java, Perl,
   Ruby, Python, Erlang, PHP and C#.
 
+- [unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench): Zero-dependency Python CLI for offline Sim2Real edge deployment pre-flight validation (Isaac Lab 3.0 / MuJoCo / `unitree_sdk2`): checks joint mappings, PD gain/torque ceilings, control frequency decimation, and observation/quaternion consistency before running policies on robot hardware.
+
 
 # Applications
 - [Edge Courier](https://github.com/bumoslab/EdgeCourier): An application for
