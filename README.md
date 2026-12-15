@@ -1089,6 +1089,8 @@ simulator focused on mobile cloud/edge/iot infrastructures.
   conditions.
 
 # Edge-AI frameworks
+- [YOLF](https://github.com/auraflaa/yolf): Training-free adaptive small-object detection for high-resolution imagery with ONNX Runtime, OpenVINO, TensorRT, TFLite, NCNN, and header-only C (`yolf_micro.h`) support.
+
 - [Adlik](https://github.com/Adlik/Adlik): Adlik [ædlik] is an end-to-end
   optimizing framework for deep learning models. The goal of Adlik is to
   accelerate deep learning inference process both on cloud and embedded
