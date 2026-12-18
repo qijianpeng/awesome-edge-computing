@@ -1035,6 +1035,12 @@ simulator focused on mobile cloud/edge/iot infrastructures.
   - Dataset: https://commonbox.vivo.xyz/s/rUeNxBRZfKL 
   - Codes: https://commonbox.vivo.xyz/s/dHMSmyouTeC
 
+- [XChips](https://xchips.org/): Open, Roofline-calibrated (2.00% MAPE)
+  edge AI chip LLM benchmark covering 82 edge SoCs/NPUs across 15 models
+  (Qwen3.5 Hybrid GatedDeltaNet, Gemma 4 E2B, 35B MoE), with verified
+  decode tok/s, tok/s/$, and NPU vs CPU fallback tracking.
+  - Code: https://github.com/Shiyao-Huang/hardware-arena
+
 # Tools
 - [ASSOLO](http://netlab-mn.unipv.it/assolo/): ASSOLO is a new active probing
   tool for estimating available bandwidth based on the concept of "self-induced
