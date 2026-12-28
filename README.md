@@ -7,7 +7,7 @@
    * [Tools](#tools)
    * [Applications](#applications)
    * [Edge-AI frameworks](#edge-ai-frameworks)
-   * [Academic institution](#academic-institution)
+   * [Academic institutions](#academic-institutions)
    * [Other awesome list](#other-awesome-list)
    * [Star History](#star-history)
 # Awesome edge computing
@@ -1489,9 +1489,9 @@ simulator focused on mobile cloud/edge/iot infrastructures.
   Models](https://github.com/VainF/Diff-Pruning), [Vision
   Transformers](https://github.com/VainF/Isomorphic-Pruning),
   [ConvNext](https://github.com/VainF/Isomorphic-Pruning),
-  [Yolov7](examples/yolov7/), [yolov8](examples/yolov8/),  [Swin
+  [Yolov7](https://github.com/VainF/Torch-Pruning/tree/master/examples/yolov7), [yolov8](https://github.com/VainF/Torch-Pruning/tree/master/examples/yolov8),  [Swin
   Transformers](examples/transformers#swin-transformers-from-hf-transformers),
-  [BERT](examples/transformers#bert-from-hf-transformers), FasterRCNN, SSD,
+  [BERT](https://github.com/VainF/Torch-Pruning/tree/master/examples/transformers), FasterRCNN, SSD,
   ResNe(X)t, DenseNet, RegNet, DeepLab, etc. Different from
   [torch.nn.utils.prune](https://pytorch.org/tutorials/intermediate/pruning_tutorial.html)
   that zeroizes parameters through masking, Torch-Pruning deploys an algorithm
